@@ -28,3 +28,9 @@ A session-based chatbot built using FastAPI, PostgreSQL, and a simple frontend.
 
 ```bash
 uvicorn app:app --reload
+
+<img width="1920" height="1080" alt="Screenshot (36)" src="https://github.com/user-attachments/assets/5cd05d12-0b2f-44c7-8dba-9b2514458cbb" />
+<img width="1920" height="1080" alt="Screenshot (37)" src="https://github.com/user-attachments/assets/182c7f91-b5d2-43ad-a8f7-e311e51e4bfa" />
+<img width="1920" height="1080" alt="Screenshot (34)" src="https://github.com/user-attachments/assets/1c6cfbda-9c7f-426f-8835-d05f787a42a1" />
+
+
